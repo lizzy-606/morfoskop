@@ -2,6 +2,18 @@
 
 Measures two things in Polish text: how flexibly a word is actually inflected, and which words are unusually characteristic of a given domain.
 
+## Development update — 28 December 2026
+
+**Work in progress**
+
+Morfoskop remains in active development, focusing on the distribution of inflectional forms within individual lexemes and their relationship to domain-specific vocabulary.
+
+Current development priorities include morphological annotation quality, sample-size sensitivity and the interpretation of paradigm coverage and entropy across different corpora. Register-axis calibration remains an ongoing part of this work.
+
+Further materials will be shared alongside completed results.
+
+---
+
 ## The idea in one paragraph
 
 Take the word "matka" (mother). If a text uses it ten times and every single time it's "matki" (genitive), that word is doing one job over and over. If a text uses "matka" across five different cases — "matka", "matce", "matkę", "matką", "matki" — the same lemma is doing five jobs. Same word, same frequency, completely different behavior. `morfoskop` measures the second thing. Most tools measure the first.
